@@ -1,0 +1,3069 @@
+{
+  "version": "Authi 1.0",
+  "generatedAt": "2025-10-16T14:59:57.827Z",
+  "systems": {
+    "cardiovascular": {
+      "conditions": {
+        "Cardiac Failure": {
+          "icd10": [
+            {
+              "code": "I11.0",
+              "description": "Hypertensive heart disease with (congestive) heart failure"
+            },
+            {
+              "code": "I13.0",
+              "description": "Hypertensive heart and renal disease with (congestive) heart failure"
+            },
+            {
+              "code": "I13.2",
+              "description": "Hypertensive heart and renal disease with both (congestive) heart failure and renal failure"
+            },
+            {
+              "code": "I50.0",
+              "description": "Congestive heart failure"
+            },
+            {
+              "code": "I50.1",
+              "description": "Left ventricular failure"
+            },
+            {
+              "code": "I50.9",
+              "description": "Heart failure, unspecified"
+            }
+          ],
+          "treatment": {
+            "diagnostic": [],
+            "ongoing": []
+          },
+          "medicines": []
+        },
+        "Cardiomyopathy": {
+          "icd10": [
+            {
+              "code": "I25.5",
+              "description": "Ischaemic cardiomyopathy"
+            },
+            {
+              "code": "I42.0",
+              "description": "Dilated cardiomyopathy"
+            },
+            {
+              "code": "I42.1",
+              "description": "Obstructive hypertrophic cardiomyopathy"
+            },
+            {
+              "code": "I42.2",
+              "description": "Other hypertrophic cardiomyopathy"
+            },
+            {
+              "code": "I42.3",
+              "description": "Endomyocardial (eosinophilic) disease"
+            },
+            {
+              "code": "I42.4",
+              "description": "Endocardial fibroelastosis"
+            },
+            {
+              "code": "I42.5",
+              "description": "Other restrictive cardiomyopathy"
+            },
+            {
+              "code": "I42.6",
+              "description": "Alcoholic cardiomyopathy"
+            },
+            {
+              "code": "I42.7",
+              "description": "Cardiomyopathy due to drugs and other external agents"
+            },
+            {
+              "code": "I42.8",
+              "description": "Other cardiomyopathies"
+            },
+            {
+              "code": "I42.9",
+              "description": "Cardiomyopathy, unspecified"
+            }
+          ],
+          "treatment": {
+            "diagnostic": [],
+            "ongoing": []
+          },
+          "medicines": [
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 90.00",
+              "medicineClass": "ACE inhibitors and diuretics",
+              "activeIngredient": "Enalapril and diuretics",
+              "medicineNameAndStrength": "Acenten                                              20/12.5mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 90.00",
+              "medicineClass": "ACE inhibitors and diuretics",
+              "activeIngredient": "Enalapril and diuretics",
+              "medicineNameAndStrength": "Enpresil co",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 90.00",
+              "medicineClass": "ACE inhibitors and diuretics",
+              "activeIngredient": "Perindopril and diuretics",
+              "medicineNameAndStrength": "Ciplasyl Plus                                          4/1.25mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 90.00",
+              "medicineClass": "ACE inhibitors and diuretics",
+              "activeIngredient": "Perindopril and diuretics",
+              "medicineNameAndStrength": "Pearinda Plus                          4/1.25mg; 8/2.5mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 90.00",
+              "medicineClass": "ACE inhibitors and diuretics",
+              "activeIngredient": "Perindopril and diuretics",
+              "medicineNameAndStrength": "Perdotor Plus                                        4/1.25mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 90.00",
+              "medicineClass": "ACE inhibitors and diuretics",
+              "activeIngredient": "Perindopril and diuretics",
+              "medicineNameAndStrength": "Perindopril co Unicorn                           4/1.25mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 90.00",
+              "medicineClass": "ACE inhibitors and diuretics",
+              "activeIngredient": "Perindopril and diuretics",
+              "medicineNameAndStrength": "Prexum Plus *                       5/1.25mg; 10/2.5mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 90.00",
+              "medicineClass": "ACE inhibitors and diuretics",
+              "activeIngredient": "Perindopril and diuretics",
+              "medicineNameAndStrength": "Trexeva Plus                                          5/1.25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "",
+              "cdaExecutiveComprehensive": "",
+              "medicineClass": "ACE inhibitors and diuretics",
+              "activeIngredient": "Perindopril and diuretics",
+              "medicineNameAndStrength": "Vectoryl Plus *                                       4/1.25mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 170.00",
+              "cdaExecutiveComprehensive": "R 180.00",
+              "medicineClass": "ACE inhibitors, other combinations",
+              "activeIngredient": "Perindopril and Bisoprolol",
+              "medicineNameAndStrength": "Cosyrel *          5/5mg; 10/5mg; 5/10mg; 10/10mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 65.00",
+              "cdaExecutiveComprehensive": "R 75.00",
+              "medicineClass": "ACE inhibitors: Plain",
+              "activeIngredient": "Captopril",
+              "medicineNameAndStrength": "Mylan Captopril                                25mg; 50mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 65.00",
+              "cdaExecutiveComprehensive": "R 75.00",
+              "medicineClass": "ACE inhibitors: Plain",
+              "activeIngredient": "Enalapril",
+              "medicineNameAndStrength": "Enalapril Arya                           5mg; 10mg; 20mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 65.00",
+              "cdaExecutiveComprehensive": "R 75.00",
+              "medicineClass": "ACE inhibitors: Plain",
+              "activeIngredient": "Enalapril",
+              "medicineNameAndStrength": "Hypace                                                        5mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 65.00",
+              "cdaExecutiveComprehensive": "R 75.00",
+              "medicineClass": "ACE inhibitors: Plain",
+              "activeIngredient": "Enalapril",
+              "medicineNameAndStrength": "Natrapress                                        10mg; 20mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 65.00",
+              "cdaExecutiveComprehensive": "R 75.00",
+              "medicineClass": "ACE inhibitors: Plain",
+              "activeIngredient": "Enalapril",
+              "medicineNameAndStrength": "Tenezil                                              10mg; 20mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 65.00",
+              "cdaExecutiveComprehensive": "R 75.00",
+              "medicineClass": "ACE inhibitors: Plain",
+              "activeIngredient": "Lisinopril",
+              "medicineNameAndStrength": "Adco-Zetomax                           5mg; 10mg; 20mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 65.00",
+              "cdaExecutiveComprehensive": "R 75.00",
+              "medicineClass": "ACE inhibitors: Plain",
+              "activeIngredient": "Perindopril",
+              "medicineNameAndStrength": "Pearinda                                              4mg; 8mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 65.00",
+              "cdaExecutiveComprehensive": "R 75.00",
+              "medicineClass": "ACE inhibitors: Plain",
+              "activeIngredient": "Perindopril",
+              "medicineNameAndStrength": "Perdotor                                              4mg; 8mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 65.00",
+              "cdaExecutiveComprehensive": "R 75.00",
+              "medicineClass": "ACE inhibitors: Plain",
+              "activeIngredient": "Perindopril",
+              "medicineNameAndStrength": "Perindopril Unicorn                               4mg; 8mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 65.00",
+              "cdaExecutiveComprehensive": "R 75.00",
+              "medicineClass": "ACE inhibitors: Plain",
+              "activeIngredient": "Perindopril",
+              "medicineNameAndStrength": "Ran-Perindopril                                             4mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 65.00",
+              "cdaExecutiveComprehensive": "R 75.00",
+              "medicineClass": "ACE inhibitors: Plain",
+              "activeIngredient": "Perindopril",
+              "medicineNameAndStrength": "Reprex                                                 4mg; 8mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 220.00",
+              "cdaExecutiveComprehensive": "R 220.00",
+              "medicineClass": "Alpha and Beta blocking agents",
+              "activeIngredient": "Carvedilol",
+              "medicineNameAndStrength": "Carloc                               6.25mg; 12.5mg; 25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 220.00",
+              "cdaExecutiveComprehensive": "R 220.00",
+              "medicineClass": "Alpha and Beta blocking agents",
+              "activeIngredient": "Carvedilol",
+              "medicineNameAndStrength": "Carvedilol Unicorn             6.25mg; 12.5mg; 25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 220.00",
+              "cdaExecutiveComprehensive": "R 220.00",
+              "medicineClass": "Alpha and Beta blocking agents",
+              "activeIngredient": "Carvedilol",
+              "medicineNameAndStrength": "Rubitrend                          6.25mg; 12.5mg; 25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Losartan and diuretics",
+              "medicineNameAndStrength": "Annin co                             50/12.5mg; 100/25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Losartan and diuretics",
+              "medicineNameAndStrength": "Austell Losartan co                              50/12.5mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Losartan and diuretics",
+              "medicineNameAndStrength": "Co-Normoten                      50/12.5mg; 100/25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Losartan and diuretics",
+              "medicineNameAndStrength": "Hylokat                               50/12.5mg; 100/25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Losartan and diuretics",
+              "medicineNameAndStrength": "Losaar Plus                         50/12.5mg; 100/25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Losartan and diuretics",
+              "medicineNameAndStrength": "Sartoc-co *                         50/12.5mg; 100/25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Losartan and diuretics",
+              "medicineNameAndStrength": "Zaario Plus                         50/12.5mg; 100/25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Losartan and diuretics",
+              "medicineNameAndStrength": "Zartan co                           50/12.5mg; 100/25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Telmisartan and diuretics",
+              "medicineNameAndStrength": "Co-Telza                            40/12.5mg; 80/12.5mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Telmisartan and diuretics",
+              "medicineNameAndStrength": "Telpres Plus                       40/12.5mg; 80/12.5mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Telmisartan and diuretics",
+              "medicineNameAndStrength": "Tesar co                            40/12.5mg; 80/12.5mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Telmisartan and diuretics",
+              "medicineNameAndStrength": "Ticarda Plus                       40/12.5mg; 80/12.5mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Telmisartan and diuretics",
+              "medicineNameAndStrength": "Tremistan Plus                   40/12.5mg; 80/12.5mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Valsartan and diuretics",
+              "medicineNameAndStrength": "Niosar co        80/12.5mg; 160/12.5mg; 160/25mg",
+              "excludedPlans": "Except: only Exec & Comp"
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Valsartan and diuretics",
+              "medicineNameAndStrength": "Regoval co       80/12.5mg; 160/12.5mg; 160/25mg",
+              "excludedPlans": "Except: only Exec & Comp"
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Valsartan and diuretics",
+              "medicineNameAndStrength": "Valheft co                         160/12.5mg; 160/25mg",
+              "excludedPlans": "Except: only Exec & Comp"
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Irbesartan",
+              "medicineNameAndStrength": "Jubitan                                         150mg; 300mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Irbesartan",
+              "medicineNameAndStrength": "Trobet                                          150mg; 300mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Losartan",
+              "medicineNameAndStrength": "Annin                                              50mg; 100mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Losartan",
+              "medicineNameAndStrength": "Austell Losartan                              50mg; 100mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Losartan",
+              "medicineNameAndStrength": "Losartan Accord                              50mg; 100mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Losartan",
+              "medicineNameAndStrength": "Losartan Macleods                          50mg; 100mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Losartan",
+              "medicineNameAndStrength": "Normoten                                       50mg; 100mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Losartan",
+              "medicineNameAndStrength": "Zaario                                             50mg; 100mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Losartan",
+              "medicineNameAndStrength": "Zartan                                            50mg; 100mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Telmisartan",
+              "medicineNameAndStrength": "Telpres                                             40mg; 80mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Telmisartan",
+              "medicineNameAndStrength": "Tesminol                                          40mg; 80mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Telmisartan",
+              "medicineNameAndStrength": "Ticarda                                             40mg; 80mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Valsartan",
+              "medicineNameAndStrength": "Niosar                                            80mg; 160mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 85.00",
+              "cdaExecutiveComprehensive": "R 85.00",
+              "medicineClass": "Anti-thrombotic agents: Vitamin K antagonists",
+              "activeIngredient": "Warfarin",
+              "medicineNameAndStrength": "Cipla-Warfarin                                              5mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 85.00",
+              "cdaExecutiveComprehensive": "R 85.00",
+              "medicineClass": "Anti-thrombotic agents: Vitamin K antagonists",
+              "activeIngredient": "Warfarin",
+              "medicineNameAndStrength": "Segavin                                                        5mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 85.00",
+              "cdaExecutiveComprehensive": "R 85.00",
+              "medicineClass": "Anti-thrombotic agents: Vitamin K antagonists",
+              "activeIngredient": "Warfarin",
+              "medicineNameAndStrength": "Warfarin 5mg Austell                                    5mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 85.00",
+              "cdaExecutiveComprehensive": "R 85.00",
+              "medicineClass": "Anti-thrombotic agents: Vitamin K antagonists",
+              "activeIngredient": "Warfarin",
+              "medicineNameAndStrength": "Warfarin 5 Unicorn                                        5mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 120.00",
+              "cdaExecutiveComprehensive": "R 120.00",
+              "medicineClass": "Arteriolar smooth muscle",
+              "activeIngredient": "Hydralazine",
+              "medicineNameAndStrength": "Hydralazine HCl 25 Kiara                             25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 120.00",
+              "cdaExecutiveComprehensive": "R 120.00",
+              "medicineClass": "agents:\nHydrazinophthalazine",
+              "activeIngredient": "Hydralazine",
+              "medicineNameAndStrength": "Hyperphen                                       10mg; 50mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 120.00",
+              "cdaExecutiveComprehensive": "R 120.00",
+              "medicineClass": "agents:\nHydrazinophthalazine",
+              "activeIngredient": "Hydralazine",
+              "medicineNameAndStrength": "Hyperphen                                       10mg; 50mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 120.00",
+              "cdaExecutiveComprehensive": "R 120.00",
+              "medicineClass": "derivatives",
+              "activeIngredient": "Hydralazine",
+              "medicineNameAndStrength": "",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 30.00",
+              "cdaExecutiveComprehensive": "R 35.00",
+              "medicineClass": "Aspirin: Cardiovascular",
+              "activeIngredient": "Acetylsalicylic acid",
+              "medicineNameAndStrength": "Aspirin 100 Clicks                                      100mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 30.00",
+              "cdaExecutiveComprehensive": "R 35.00",
+              "medicineClass": "Aspirin: Cardiovascular",
+              "activeIngredient": "Acetylsalicylic acid",
+              "medicineNameAndStrength": "Coprin                                                      100mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 30.00",
+              "cdaExecutiveComprehensive": "R 35.00",
+              "medicineClass": "Aspirin: Cardiovascular",
+              "activeIngredient": "Acetylsalicylic acid",
+              "medicineNameAndStrength": "Myoprin *                                                 100mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 30.00",
+              "cdaExecutiveComprehensive": "R 35.00",
+              "medicineClass": "Aspirin: Cardiovascular",
+              "activeIngredient": "Acetylsalicylic acid",
+              "medicineNameAndStrength": "(Not available on KeyCare plans)",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 30.00",
+              "cdaExecutiveComprehensive": "R 35.00",
+              "medicineClass": "Aspirin: Cardiovascular",
+              "activeIngredient": "Acetylsalicylic acid",
+              "medicineNameAndStrength": "Trinprin                                                    100mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 60.00",
+              "cdaExecutiveComprehensive": "R 70.00",
+              "medicineClass": "Beta blocking agents: Selective",
+              "activeIngredient": "Bisoprolol",
+              "medicineNameAndStrength": "Adco-Bisocor                                      5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 60.00",
+              "cdaExecutiveComprehensive": "R 70.00",
+              "medicineClass": "Beta blocking agents: Selective",
+              "activeIngredient": "Bisoprolol",
+              "medicineNameAndStrength": "Biloblok                                              5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 60.00",
+              "cdaExecutiveComprehensive": "R 70.00",
+              "medicineClass": "Beta blocking agents: Selective",
+              "activeIngredient": "Bisoprolol",
+              "medicineNameAndStrength": "Bilocor                                               5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 60.00",
+              "cdaExecutiveComprehensive": "R 70.00",
+              "medicineClass": "Beta blocking agents: Selective",
+              "activeIngredient": "Bisoprolol",
+              "medicineNameAndStrength": "Bislo                                                   5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 60.00",
+              "cdaExecutiveComprehensive": "R 70.00",
+              "medicineClass": "Beta blocking agents: Selective",
+              "activeIngredient": "Bisoprolol",
+              "medicineNameAndStrength": "Bisoprolol Unicorn                              5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 60.00",
+              "cdaExecutiveComprehensive": "R 70.00",
+              "medicineClass": "Beta blocking agents: Selective",
+              "activeIngredient": "Bisoprolol",
+              "medicineNameAndStrength": "Emcor                                                5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 60.00",
+              "cdaExecutiveComprehensive": "R 70.00",
+              "medicineClass": "Beta blocking agents: Selective",
+              "activeIngredient": "Bisoprolol",
+              "medicineNameAndStrength": "Presicard                                            5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 35.00",
+              "cdaExecutiveComprehensive": "R 35.00",
+              "medicineClass": "Cardiac glycosides: Digoxin",
+              "activeIngredient": "Digoxin",
+              "medicineNameAndStrength": "Lanoxin                                   0.0625mg; 0.25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 35.00",
+              "cdaExecutiveComprehensive": "R 35.00",
+              "medicineClass": "Cardiac glycosides: Digoxin",
+              "activeIngredient": "Digoxin",
+              "medicineNameAndStrength": "Lanoxin paediatric/geriatric syrup       0.05mg/1ml",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 20.00",
+              "cdaExecutiveComprehensive": "R 40.00",
+              "medicineClass": "High-ceiling diuretics",
+              "activeIngredient": "Furosemide",
+              "medicineNameAndStrength": "Defulide                                                     40mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 20.00",
+              "cdaExecutiveComprehensive": "R 40.00",
+              "medicineClass": "High-ceiling diuretics",
+              "activeIngredient": "Furosemide",
+              "medicineNameAndStrength": "Furobe                                                        40mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 20.00",
+              "cdaExecutiveComprehensive": "R 40.00",
+              "medicineClass": "High-ceiling diuretics",
+              "activeIngredient": "Furosemide",
+              "medicineNameAndStrength": "Furosemide  40 Unimed                               40mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 15.00",
+              "cdaExecutiveComprehensive": "R 15.00",
+              "medicineClass": "Low-ceiling diuretics: Thiazides, plain",
+              "activeIngredient": "Hydrochlorothiazide",
+              "medicineNameAndStrength": "Gulf Hydrochlorothiazide                             25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 15.00",
+              "cdaExecutiveComprehensive": "R 15.00",
+              "medicineClass": "Low-ceiling diuretics: Thiazides, plain",
+              "activeIngredient": "Hydrochlorothiazide",
+              "medicineNameAndStrength": "Ridaq                                                       12.5mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 15.00",
+              "cdaExecutiveComprehensive": "R 15.00",
+              "medicineClass": "Low-ceiling diuretics: Thiazides, plain",
+              "activeIngredient": "Hydrochlorothiazide",
+              "medicineNameAndStrength": "Zidaflo                                           12.5mg; 25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 25.00",
+              "cdaExecutiveComprehensive": "R 25.00",
+              "medicineClass": "Low-ceiling diuretics: excluding Thiazides",
+              "activeIngredient": "Indapamide",
+              "medicineNameAndStrength": "Adco-Dapamax                                          2.5mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 25.00",
+              "cdaExecutiveComprehensive": "R 25.00",
+              "medicineClass": "Low-ceiling diuretics: excluding Thiazides",
+              "activeIngredient": "Indapamide",
+              "medicineNameAndStrength": "Catexan                                                     2.5mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 25.00",
+              "cdaExecutiveComprehensive": "R 25.00",
+              "medicineClass": "Low-ceiling diuretics: excluding Thiazides",
+              "activeIngredient": "Indapamide",
+              "medicineNameAndStrength": "Cipla-Indapamide                                       2.5mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 25.00",
+              "cdaExecutiveComprehensive": "R 25.00",
+              "medicineClass": "Low-ceiling diuretics: excluding Thiazides",
+              "activeIngredient": "Indapamide",
+              "medicineNameAndStrength": "Daptril *                                                    2.5mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 25.00",
+              "cdaExecutiveComprehensive": "R 25.00",
+              "medicineClass": "Low-ceiling diuretics: excluding Thiazides",
+              "activeIngredient": "Indapamide",
+              "medicineNameAndStrength": "Mylan Indapamide                                     2.5mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 120.00",
+              "cdaExecutiveComprehensive": "R 120.00",
+              "medicineClass": "Potassium sparing agents",
+              "activeIngredient": "Spironolactone",
+              "medicineNameAndStrength": "Aldactone                                                   25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 120.00",
+              "cdaExecutiveComprehensive": "R 120.00",
+              "medicineClass": "Potassium sparing agents",
+              "activeIngredient": "Spironolactone",
+              "medicineNameAndStrength": "Spiractin *                                                   25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 120.00",
+              "cdaExecutiveComprehensive": "R 120.00",
+              "medicineClass": "Potassium sparing agents",
+              "activeIngredient": "Spironolactone",
+              "medicineNameAndStrength": "Spironolactone 25mg Accord                       25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 120.00",
+              "cdaExecutiveComprehensive": "R 120.00",
+              "medicineClass": "Potassium sparing agents",
+              "activeIngredient": "Spironolactone",
+              "medicineNameAndStrength": "Spironolactone 25 Kiara                               25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 130.00",
+              "cdaExecutiveComprehensive": "R 130.00",
+              "medicineClass": "Potassium supplements",
+              "activeIngredient": "Potassium chloride",
+              "medicineNameAndStrength": "Plenish-K SR *                                           600mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 130.00",
+              "cdaExecutiveComprehensive": "R 130.00",
+              "medicineClass": "Potassium supplements",
+              "activeIngredient": "Potassium chloride",
+              "medicineNameAndStrength": "Ultipot                                                      600mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 250.00",
+              "cdaExecutiveComprehensive": "R 250.00",
+              "medicineClass": "Vasodilators in cardiac disease:\nOrganic nitrates",
+              "activeIngredient": "Isosorbide dinitrate",
+              "medicineNameAndStrength": "Isosorbide dinitrate Kiara                    5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 250.00",
+              "cdaExecutiveComprehensive": "R 250.00",
+              "medicineClass": "Vasodilators in cardiac disease:\nOrganic nitrates",
+              "activeIngredient": "Isosorbide mononitrate",
+              "medicineNameAndStrength": "Ismo                                                           20mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 250.00",
+              "cdaExecutiveComprehensive": "R 250.00",
+              "medicineClass": "Vasodilators in cardiac disease:\nOrganic nitrates",
+              "activeIngredient": "Isosorbide mononitrate",
+              "medicineNameAndStrength": "Monicor SR                                                 60mg",
+              "excludedPlans": ""
+            }
+          ]
+        },
+        "Coronary Artery Disease": {
+          "icd10": [
+            {
+              "code": "I20.0",
+              "description": "Unstable angina"
+            },
+            {
+              "code": "I20.1",
+              "description": "Angina pectoris with documented spasm"
+            },
+            {
+              "code": "I20.8",
+              "description": "Other forms of angina pectoris"
+            },
+            {
+              "code": "I20.9",
+              "description": "Angina pectoris, unspecified"
+            },
+            {
+              "code": "I25.0",
+              "description": "Atherosclerotic cardiovascular disease, so described"
+            },
+            {
+              "code": "I25.1",
+              "description": "Atherosclerotic heart disease"
+            },
+            {
+              "code": "I25.2",
+              "description": "Old myocardial infarction"
+            },
+            {
+              "code": "I25.3",
+              "description": "Aneurysm of heart"
+            },
+            {
+              "code": "I25.4",
+              "description": "Coronary artery aneurysm"
+            },
+            {
+              "code": "I25.5",
+              "description": "Ischaemic cardiomyopathy"
+            },
+            {
+              "code": "I25.6",
+              "description": "Silent myocardial ischaemia"
+            },
+            {
+              "code": "I25.8",
+              "description": "Other forms of chronic ischaemic heart disease"
+            },
+            {
+              "code": "I25.9",
+              "description": "Chronic ischaemic heart disease, unspecified"
+            }
+          ],
+          "treatment": {
+            "diagnostic": [],
+            "ongoing": []
+          },
+          "medicines": []
+        },
+        "Dysrhytmias": {
+          "icd10": [
+            {
+              "code": "I47.2",
+              "description": "Ventricular tachycardia"
+            },
+            {
+              "code": "I48.0",
+              "description": "Paroxysmal atrial fibrillation"
+            },
+            {
+              "code": "I48.1",
+              "description": "Persistent atrial fibrillation"
+            },
+            {
+              "code": "I48.2",
+              "description": "Chronic atrial fibrillation"
+            },
+            {
+              "code": "I48.3",
+              "description": "Typical atrial flutter"
+            },
+            {
+              "code": "I48.4",
+              "description": "Atypical atrial flutter"
+            },
+            {
+              "code": "I48.9",
+              "description": "Atrial fibrillation and atrial flutter, unspecified"
+            }
+          ],
+          "treatment": {
+            "diagnostic": [],
+            "ongoing": []
+          },
+          "medicines": []
+        },
+        "Haemophilia": {
+          "icd10": [
+            {
+              "code": "D66",
+              "description": "Hereditary factor VIII deficiency"
+            },
+            {
+              "code": "D67",
+              "description": "Hereditary factor IX deficiency"
+            }
+          ],
+          "treatment": {
+            "diagnostic": [
+              {
+                "description": "1",
+                "code": "2",
+                "covered": ""
+              },
+              {
+                "description": "1",
+                "code": "",
+                "covered": ""
+              },
+              {
+                "description": "1",
+                "code": "",
+                "covered": ""
+              }
+            ],
+            "ongoing": [
+              {
+                "description": "2",
+                "code": "",
+                "covered": ""
+              }
+            ],
+            "specialistsPerYear": 2
+          },
+          "medicines": [
+            {
+              "cdaCorePrioritySaver": "R 5.00",
+              "cdaExecutiveComprehensive": "R 5.00",
+              "medicineClass": "Analgesics: Paracetamol",
+              "activeIngredient": "Paracetamol",
+              "medicineNameAndStrength": "Adco-Napamol bucket                                500mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 5.00",
+              "cdaExecutiveComprehensive": "R 5.00",
+              "medicineClass": "Analgesics: Paracetamol",
+              "activeIngredient": "Paracetamol",
+              "medicineNameAndStrength": "Adco-Prolief                                              500mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 440.00",
+              "cdaExecutiveComprehensive": "R 440.00",
+              "medicineClass": "Anti-fibrinolytics: Amino acids",
+              "activeIngredient": "Tranexamic acid",
+              "medicineNameAndStrength": "Emkapron                                                 500mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 440.00",
+              "cdaExecutiveComprehensive": "R 440.00",
+              "medicineClass": "Anti-fibrinolytics: Amino acids",
+              "activeIngredient": "Tranexamic acid",
+              "medicineNameAndStrength": "Fibtin                                                        500mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R50 000",
+              "cdaExecutiveComprehensive": "R50 000",
+              "medicineClass": "Blood coagulation factors",
+              "activeIngredient": "Coagulation factor VIII",
+              "medicineNameAndStrength": "Haemosolvate VIII                   300U; 500U; 1000U",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R50 000",
+              "cdaExecutiveComprehensive": "R50 000",
+              "medicineClass": "Blood coagulation factors",
+              "activeIngredient": "Coagulation factor VIII",
+              "medicineNameAndStrength": "Octanate vial 5ml                                         250U",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R50 000",
+              "cdaExecutiveComprehensive": "R50 000",
+              "medicineClass": "Blood coagulation factors",
+              "activeIngredient": "Coagulation factor VIII",
+              "medicineNameAndStrength": "Octanate vial 10ml                           500U; 1000U",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R50 000",
+              "cdaExecutiveComprehensive": "R50 000",
+              "medicineClass": "Blood coagulation factors",
+              "activeIngredient": "Coagulation factor IX",
+              "medicineNameAndStrength": "Haemosolvex IX                                           500U",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R50 000",
+              "cdaExecutiveComprehensive": "R50 000",
+              "medicineClass": "Blood coagulation factors",
+              "activeIngredient": "Coagulation factor IX",
+              "medicineNameAndStrength": "Octanine F vial 30ml                         500U; 1000U",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R1 500",
+              "cdaExecutiveComprehensive": "R1 750",
+              "medicineClass": "Posterior pituitary hormones: Vasopressin and analogues",
+              "activeIngredient": "Desmopressin",
+              "medicineNameAndStrength": "Ddavp nasal spray 5ml                         0.1mg/1ml",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R1 500",
+              "cdaExecutiveComprehensive": "R1 750",
+              "medicineClass": "Posterior pituitary hormones: Vasopressin and analogues",
+              "activeIngredient": "Desmopressin",
+              "medicineNameAndStrength": "Minirin melt                    60mcg; 120mcg; 240mcg",
+              "excludedPlans": ""
+            }
+          ]
+        },
+        "Hyperlipidaemia": {
+          "icd10": [
+            {
+              "code": "E78.0",
+              "description": "Pure hypercholesterolaemia"
+            },
+            {
+              "code": "E78.1",
+              "description": "Pure hyperglyceridaemia"
+            },
+            {
+              "code": "E78.2",
+              "description": "Mixed hyperlipidaemia"
+            },
+            {
+              "code": "E78.3",
+              "description": "Hyperchylomicronaemia"
+            },
+            {
+              "code": "E78.4",
+              "description": "Other hyperlipidaemia"
+            },
+            {
+              "code": "E78.5",
+              "description": "Hyperlipidaemia, unspecified"
+            }
+          ],
+          "treatment": {
+            "diagnostic": [
+              {
+                "description": "1",
+                "code": "0",
+                "covered": ""
+              },
+              {
+                "description": "1",
+                "code": "",
+                "covered": ""
+              },
+              {
+                "description": "1",
+                "code": "",
+                "covered": ""
+              },
+              {
+                "description": "1",
+                "code": "",
+                "covered": ""
+              },
+              {
+                "description": "1",
+                "code": "",
+                "covered": ""
+              },
+              {
+                "description": "1",
+                "code": "",
+                "covered": ""
+              }
+            ],
+            "ongoing": [
+              {
+                "description": "0",
+                "code": "",
+                "covered": ""
+              }
+            ],
+            "specialistsPerYear": 0
+          },
+          "medicines": [
+            {
+              "cdaCorePrioritySaver": "R 190.00",
+              "cdaExecutiveComprehensive": "R 190.00",
+              "medicineClass": "Lipid modifying agents: Combinations",
+              "activeIngredient": "Atorvastatin, Amlodipine and Perindopril",
+              "medicineNameAndStrength": "Triveram *         10/5/5mg; 20/5/5mg; 20/10/5mg; 20/10/10mg; 40/10/10mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 335.00",
+              "cdaExecutiveComprehensive": "R 335.00",
+              "medicineClass": "Lipid modifying agents: Combinations",
+              "activeIngredient": "Pravastatin and Fenofibrate",
+              "medicineNameAndStrength": "Pravafen                                              40/160mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 275.00",
+              "cdaExecutiveComprehensive": "R 275.00",
+              "medicineClass": "Lipid modifying agents: Fibrates",
+              "activeIngredient": "Bezafibrate",
+              "medicineNameAndStrength": "Bezalip Retard                                          400mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 275.00",
+              "cdaExecutiveComprehensive": "R 275.00",
+              "medicineClass": "Lipid modifying agents: Fibrates",
+              "activeIngredient": "Bezafibrate",
+              "medicineNameAndStrength": "Sandoz Bezafibrate                                    400mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 45.00",
+              "cdaExecutiveComprehensive": "R 45.00",
+              "medicineClass": "Lipid modifying agents: Statins",
+              "activeIngredient": "Atorvastatin",
+              "medicineNameAndStrength": "Alipto                                     10mg; 20mg; 40mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 45.00",
+              "cdaExecutiveComprehensive": "R 45.00",
+              "medicineClass": "Lipid modifying agents: Statins",
+              "activeIngredient": "Atorvastatin",
+              "medicineNameAndStrength": "Aspavor                                  10mg; 20mg; 40mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 45.00",
+              "cdaExecutiveComprehensive": "R 45.00",
+              "medicineClass": "Lipid modifying agents: Statins",
+              "activeIngredient": "Atorvastatin",
+              "medicineNameAndStrength": "Dezzolip                                 10mg; 20mg; 40mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 45.00",
+              "cdaExecutiveComprehensive": "R 45.00",
+              "medicineClass": "Lipid modifying agents: Statins",
+              "activeIngredient": "Atorvastatin",
+              "medicineNameAndStrength": "Lipogen                        10mg; 20mg; 40mg; 80mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 45.00",
+              "cdaExecutiveComprehensive": "R 45.00",
+              "medicineClass": "Lipid modifying agents: Statins",
+              "activeIngredient": "Atorvastatin",
+              "medicineNameAndStrength": "Vasmak                        10mg; 20mg; 40mg; 80mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 45.00",
+              "cdaExecutiveComprehensive": "R 45.00",
+              "medicineClass": "Lipid modifying agents: Statins",
+              "activeIngredient": "Simvastatin",
+              "medicineNameAndStrength": "Adco-Simvastatin                    10mg; 20mg; 40mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 45.00",
+              "cdaExecutiveComprehensive": "R 45.00",
+              "medicineClass": "Lipid modifying agents: Statins",
+              "activeIngredient": "Simvastatin",
+              "medicineNameAndStrength": "Austell-Simvastatin                 10mg; 20mg; 40mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 45.00",
+              "cdaExecutiveComprehensive": "R 45.00",
+              "medicineClass": "Lipid modifying agents: Statins",
+              "activeIngredient": "Simvastatin",
+              "medicineNameAndStrength": "Choleste                                 10mg; 20mg; 40mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 45.00",
+              "cdaExecutiveComprehensive": "R 45.00",
+              "medicineClass": "Lipid modifying agents: Statins",
+              "activeIngredient": "Simvastatin",
+              "medicineNameAndStrength": "Cipla-Simvastatin                    10mg; 20mg; 40mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 45.00",
+              "cdaExecutiveComprehensive": "R 45.00",
+              "medicineClass": "Lipid modifying agents: Statins",
+              "activeIngredient": "Simvastatin",
+              "medicineNameAndStrength": "Lipidex                                             10mg; 20mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 45.00",
+              "cdaExecutiveComprehensive": "R 45.00",
+              "medicineClass": "Lipid modifying agents: Statins",
+              "activeIngredient": "Simvastatin",
+              "medicineNameAndStrength": "Roltesim                                 10mg; 20mg; 40mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 45.00",
+              "cdaExecutiveComprehensive": "R 45.00",
+              "medicineClass": "Lipid modifying agents: Statins",
+              "activeIngredient": "Simvastatin",
+              "medicineNameAndStrength": "Simcard *                                          10mg; 20mg",
+              "excludedPlans": ""
+            }
+          ]
+        },
+        "Hypertension": {
+          "icd10": [
+            {
+              "code": "I10",
+              "description": "Essential (primary) hypertension"
+            },
+            {
+              "code": "I11.0",
+              "description": "Hypertensive heart disease with (congestive) heart failure"
+            },
+            {
+              "code": "I11.9",
+              "description": "Hypertensive heart disease without (congestive) heart failure"
+            },
+            {
+              "code": "I12.0",
+              "description": "Hypertensive renal disease with renal failure"
+            },
+            {
+              "code": "I12.9",
+              "description": "Hypertensive renal disease without renal failure"
+            },
+            {
+              "code": "I13.0",
+              "description": "Hypertensive heart and renal disease with (congestive) heart failure"
+            },
+            {
+              "code": "I13.1",
+              "description": "Hypertensive heart and renal disease with renal failure"
+            },
+            {
+              "code": "I13.2",
+              "description": "Hypertensive heart and renal disease with both (congestive) heart failure and renal failure"
+            },
+            {
+              "code": "I13.9",
+              "description": "Hypertensive heart and renal disease, unspecified"
+            },
+            {
+              "code": "I15.0",
+              "description": "Renovascular hypertension"
+            },
+            {
+              "code": "I15.1",
+              "description": "Hypertension secondary to other renal disorders"
+            },
+            {
+              "code": "I15.2",
+              "description": "Hypertension secondary to endocrine disorders"
+            },
+            {
+              "code": "I15.8",
+              "description": "Other secondary hypertension"
+            },
+            {
+              "code": "I15.9",
+              "description": "Secondary hypertension, unspecified"
+            },
+            {
+              "code": "O10.0",
+              "description": "Pre-existing essential hypertension complicating pregnancy, childbirth and the puerperium"
+            },
+            {
+              "code": "O10.1",
+              "description": "Pre-existing hypertensive heart disease complicating pregnancy, childbirth and the puerperium"
+            },
+            {
+              "code": "O10.2",
+              "description": "Pre-existing hypertensive renal disease complicating pregnancy, childbirth and the puerperium"
+            },
+            {
+              "code": "O10.3",
+              "description": "Pre-existing hypertensive heart and renal disease complicating pregnancy, childbirth and the puerperium"
+            },
+            {
+              "code": "O10.4",
+              "description": "Pre-existing secondary hypertension complicating pregnancy, childbirth and the puerperium"
+            },
+            {
+              "code": "O10.9",
+              "description": "Unspecified pre-existing hypertension complicating pregnancy, childbirth and the puerperium"
+            },
+            {
+              "code": "O11",
+              "description": "Pre-existing hypertensive disorder with superimposed proteinuria"
+            },
+            {
+              "code": "O13",
+              "description": "Gestational [pregnancy-induced] hypertension"
+            },
+            {
+              "code": "O16",
+              "description": "Unspecified maternal hypertension"
+            }
+          ],
+          "treatment": {
+            "diagnostic": [
+              {
+                "description": "1",
+                "code": "1",
+                "covered": ""
+              },
+              {
+                "description": "1",
+                "code": "",
+                "covered": ""
+              },
+              {
+                "description": "1",
+                "code": "",
+                "covered": ""
+              },
+              {
+                "description": "1",
+                "code": "",
+                "covered": ""
+              },
+              {
+                "description": "1",
+                "code": "",
+                "covered": ""
+              },
+              {
+                "description": "1",
+                "code": "",
+                "covered": ""
+              },
+              {
+                "description": "1",
+                "code": "",
+                "covered": ""
+              },
+              {
+                "description": "1",
+                "code": "",
+                "covered": ""
+              }
+            ],
+            "ongoing": [
+              {
+                "description": "1",
+                "code": "",
+                "covered": ""
+              }
+            ],
+            "specialistsPerYear": 1
+          },
+          "medicines": [
+            {
+              "cdaCorePrioritySaver": "R 125.00",
+              "cdaExecutiveComprehensive": "R 125.00",
+              "medicineClass": "ACE inhibitors and calcium channel blockers",
+              "activeIngredient": "Perindopril and Amlodipine",
+              "medicineNameAndStrength": "Amlessa               4/5mg; 4/10mg; 8/5mg; 8/10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 125.00",
+              "cdaExecutiveComprehensive": "R 125.00",
+              "medicineClass": "ACE inhibitors and calcium channel blockers",
+              "activeIngredient": "Perindopril and Amlodipine",
+              "medicineNameAndStrength": "Mixanval           5/5mg; 10/5mg; 5/10mg; 10/10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 125.00",
+              "cdaExecutiveComprehensive": "R 125.00",
+              "medicineClass": "ACE inhibitors and calcium channel blockers",
+              "activeIngredient": "Perindopril and Amlodipine",
+              "medicineNameAndStrength": "Pearloc                 4/5mg; 4/10mg; 8/5mg; 8/10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 125.00",
+              "cdaExecutiveComprehensive": "R 125.00",
+              "medicineClass": "ACE inhibitors and calcium channel blockers",
+              "activeIngredient": "Perindopril and Amlodipine",
+              "medicineNameAndStrength": "Teprilam           5/5mg; 10/5mg; 5/10mg; 10/10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 90.00",
+              "medicineClass": "ACE inhibitors and diuretics",
+              "activeIngredient": "Enalapril and diuretics",
+              "medicineNameAndStrength": "Acenten                                              20/12.5mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 90.00",
+              "medicineClass": "ACE inhibitors and diuretics",
+              "activeIngredient": "Enalapril and diuretics",
+              "medicineNameAndStrength": "Enpresil co",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 90.00",
+              "medicineClass": "ACE inhibitors and diuretics",
+              "activeIngredient": "Perindopril and diuretics",
+              "medicineNameAndStrength": "Ciplasyl Plus                                          4/1.25mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 90.00",
+              "medicineClass": "ACE inhibitors and diuretics",
+              "activeIngredient": "Perindopril and diuretics",
+              "medicineNameAndStrength": "Pearinda Plus                          4/1.25mg; 8/2.5mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 90.00",
+              "medicineClass": "ACE inhibitors and diuretics",
+              "activeIngredient": "Perindopril and diuretics",
+              "medicineNameAndStrength": "Perdotor Plus                                        4/1.25mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 90.00",
+              "medicineClass": "ACE inhibitors and diuretics",
+              "activeIngredient": "Perindopril and diuretics",
+              "medicineNameAndStrength": "Perindopril co Unicorn                           4/1.25mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 90.00",
+              "medicineClass": "ACE inhibitors and diuretics",
+              "activeIngredient": "Perindopril and diuretics",
+              "medicineNameAndStrength": "Prexum Plus *                       5/1.25mg; 10/2.5mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 90.00",
+              "medicineClass": "ACE inhibitors and diuretics",
+              "activeIngredient": "Perindopril and diuretics",
+              "medicineNameAndStrength": "Trexeva Plus                                          5/1.25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 90.00",
+              "medicineClass": "ACE inhibitors and diuretics",
+              "activeIngredient": "Perindopril and diuretics",
+              "medicineNameAndStrength": "Vectoryl Plus *                                       4/1.25mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 170.00",
+              "cdaExecutiveComprehensive": "R 180.00",
+              "medicineClass": "ACE inhibitors, other combinations",
+              "activeIngredient": "Perindopril, Amlodipine and Indapamide",
+              "medicineNameAndStrength": "Triplixam *                   5/1.25/5mg; 5/1.25/10mg; 10/2.5/5mg; 10/2.5/10mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 170.00",
+              "cdaExecutiveComprehensive": "R 180.00",
+              "medicineClass": "ACE inhibitors, other combinations",
+              "activeIngredient": "Perindopril and Bisoprolol",
+              "medicineNameAndStrength": "Cosyrel *          5/5mg; 10/5mg; 5/10mg; 10/10mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 65.00",
+              "cdaExecutiveComprehensive": "R 75.00",
+              "medicineClass": "ACE inhibitors: Plain",
+              "activeIngredient": "Captopril",
+              "medicineNameAndStrength": "Mylan Captopril                                25mg; 50mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 65.00",
+              "cdaExecutiveComprehensive": "R 75.00",
+              "medicineClass": "ACE inhibitors: Plain",
+              "activeIngredient": "Enalapril",
+              "medicineNameAndStrength": "Enalapril Arya                           5mg; 10mg; 20mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 65.00",
+              "cdaExecutiveComprehensive": "R 75.00",
+              "medicineClass": "ACE inhibitors: Plain",
+              "activeIngredient": "Enalapril",
+              "medicineNameAndStrength": "Hypace                                                        5mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 65.00",
+              "cdaExecutiveComprehensive": "R 75.00",
+              "medicineClass": "ACE inhibitors: Plain",
+              "activeIngredient": "Enalapril",
+              "medicineNameAndStrength": "Natrapress                                       10mg; 20mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 65.00",
+              "cdaExecutiveComprehensive": "R 75.00",
+              "medicineClass": "ACE inhibitors: Plain",
+              "activeIngredient": "Enalapril",
+              "medicineNameAndStrength": "Tenezil                                              10mg; 20mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 65.00",
+              "cdaExecutiveComprehensive": "R 75.00",
+              "medicineClass": "ACE inhibitors: Plain",
+              "activeIngredient": "Lisinopril",
+              "medicineNameAndStrength": "Adco-Zetomax                          5mg; 10mg; 20mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 65.00",
+              "cdaExecutiveComprehensive": "R 75.00",
+              "medicineClass": "ACE inhibitors: Plain",
+              "activeIngredient": "Perindopril",
+              "medicineNameAndStrength": "Pearinda                                              4mg; 8mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 65.00",
+              "cdaExecutiveComprehensive": "R 75.00",
+              "medicineClass": "ACE inhibitors: Plain",
+              "activeIngredient": "Perindopril",
+              "medicineNameAndStrength": "Perdotor                                              4mg; 8mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 65.00",
+              "cdaExecutiveComprehensive": "R 75.00",
+              "medicineClass": "ACE inhibitors: Plain",
+              "activeIngredient": "Perindopril",
+              "medicineNameAndStrength": "Perindopril Unicorn                               4mg; 8mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 65.00",
+              "cdaExecutiveComprehensive": "R 75.00",
+              "medicineClass": "ACE inhibitors: Plain",
+              "activeIngredient": "Perindopril",
+              "medicineNameAndStrength": "Ran-Perindopril                                             4mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 65.00",
+              "cdaExecutiveComprehensive": "R 75.00",
+              "medicineClass": "ACE inhibitors: Plain",
+              "activeIngredient": "Perindopril",
+              "medicineNameAndStrength": "Reprex                                                 4mg; 8mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 220.00",
+              "cdaExecutiveComprehensive": "R 220.00",
+              "medicineClass": "Alpha and Beta blocking agents",
+              "activeIngredient": "Carvedilol",
+              "medicineNameAndStrength": "Carloc                               6.25mg; 12.5mg; 25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 220.00",
+              "cdaExecutiveComprehensive": "R 220.00",
+              "medicineClass": "Alpha and Beta blocking agents",
+              "activeIngredient": "Carvedilol",
+              "medicineNameAndStrength": "Carvedilol Unicorn             6.25mg; 12.5mg; 25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 220.00",
+              "cdaExecutiveComprehensive": "R 220.00",
+              "medicineClass": "Alpha and Beta blocking agents",
+              "activeIngredient": "Carvedilol",
+              "medicineNameAndStrength": "Rubitrend                          6.25mg; 12.5mg; 25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 155.00",
+              "cdaExecutiveComprehensive": "R 190.00",
+              "medicineClass": "Angiotensin II antagonists and calcium channel blockers",
+              "activeIngredient": "Telmisartan and Amlodipine",
+              "medicineNameAndStrength": "Mizart Plus   40/5mg; 40/10mg; 80/5mg; 80/10mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 155.00",
+              "cdaExecutiveComprehensive": "R 190.00",
+              "medicineClass": "Angiotensin II antagonists and calcium channel blockers",
+              "activeIngredient": "Telmisartan and Amlodipine",
+              "medicineNameAndStrength": "Tecarini        40/5mg; 40/10mg; 80/5mg; 80/10mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 155.00",
+              "cdaExecutiveComprehensive": "R 190.00",
+              "medicineClass": "Angiotensin II antagonists and calcium channel blockers",
+              "activeIngredient": "Telmisartan and Amlodipine",
+              "medicineNameAndStrength": "Tesamolot    40/5mg; 40/10mg; 80/5mg; 80/10mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 155.00",
+              "cdaExecutiveComprehensive": "R 190.00",
+              "medicineClass": "Angiotensin II antagonists and calcium channel blockers",
+              "activeIngredient": "Telmisartan and Amlodipine",
+              "medicineNameAndStrength": "Tesdyn         40/5mg; 40/10mg; 80/5mg; 80/10mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 155.00",
+              "cdaExecutiveComprehensive": "R 190.00",
+              "medicineClass": "Angiotensin II antagonists and calcium channel blockers",
+              "activeIngredient": "Valsartan and Amlodipine",
+              "medicineNameAndStrength": "Arlozyb                                 5/160mg; 10/160mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 155.00",
+              "cdaExecutiveComprehensive": "R 190.00",
+              "medicineClass": "Angiotensin II antagonists and calcium channel blockers",
+              "activeIngredient": "Valsartan and Amlodipine",
+              "medicineNameAndStrength": "Calsar                      5/80mg; 5/160mg; 10/160mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 155.00",
+              "cdaExecutiveComprehensive": "R 190.00",
+              "medicineClass": "Angiotensin II antagonists and calcium channel blockers",
+              "activeIngredient": "Valsartan and Amlodipine",
+              "medicineNameAndStrength": "Dafiro                                   5/160mg; 10/160mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 155.00",
+              "cdaExecutiveComprehensive": "R 190.00",
+              "medicineClass": "Angiotensin II antagonists and calcium channel blockers",
+              "activeIngredient": "Valsartan and Amlodipine",
+              "medicineNameAndStrength": "Duoforce                               5/160mg; 10/160mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 155.00",
+              "cdaExecutiveComprehensive": "R 190.00",
+              "medicineClass": "Angiotensin II antagonists and calcium channel blockers",
+              "activeIngredient": "Valsartan and Amlodipine",
+              "medicineNameAndStrength": "Forgevasc                              5/160mg; 10/160mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 155.00",
+              "cdaExecutiveComprehensive": "R 190.00",
+              "medicineClass": "Angiotensin II antagonists and calcium channel blockers",
+              "activeIngredient": "Valsartan and Amlodipine",
+              "medicineNameAndStrength": "Gemvalaz                              5/160mg; 10/160mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 155.00",
+              "cdaExecutiveComprehensive": "R 190.00",
+              "medicineClass": "Angiotensin II antagonists and calcium channel blockers",
+              "activeIngredient": "Valsartan and Amlodipine",
+              "medicineNameAndStrength": "Tensoforj                               5/160mg; 10/160mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 155.00",
+              "cdaExecutiveComprehensive": "R 190.00",
+              "medicineClass": "Angiotensin II antagonists and calcium channel blockers",
+              "activeIngredient": "Valsartan and Amlodipine",
+              "medicineNameAndStrength": "Valduo                                  5/160mg; 10/160mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 155.00",
+              "cdaExecutiveComprehensive": "R 190.00",
+              "medicineClass": "Angiotensin II antagonists and calcium channel blockers",
+              "activeIngredient": "Valsartan and Amlodipine",
+              "medicineNameAndStrength": "Valvasc                                 5/160mg; 10/160mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 155.00",
+              "cdaExecutiveComprehensive": "R 190.00",
+              "medicineClass": "Angiotensin II antagonists and calcium channel blockers",
+              "activeIngredient": "Valsartan and Amlodipine",
+              "medicineNameAndStrength": "Zyvasc                                   5/160mg; 10/160mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Losartan and diuretics",
+              "medicineNameAndStrength": "Annin co                             50/12.5mg; 100/25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Losartan and diuretics",
+              "medicineNameAndStrength": "Austell Losartan co                               50/12.5mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Losartan and diuretics",
+              "medicineNameAndStrength": "Co-Normoten                      50/12.5mg; 100/25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Losartan and diuretics",
+              "medicineNameAndStrength": "Hylokat                               50/12.5mg; 100/25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Losartan and diuretics",
+              "medicineNameAndStrength": "Losaar Plus                         50/12.5mg; 100/25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Losartan and diuretics",
+              "medicineNameAndStrength": "Sartoc-co *                          50/12.5mg; 100/25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Losartan and diuretics",
+              "medicineNameAndStrength": "Zaario Plus                         50/12.5mg; 100/25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Losartan and diuretics",
+              "medicineNameAndStrength": "Zartan co                           50/12.5mg; 100/25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Telmisartan and diuretics",
+              "medicineNameAndStrength": "Co-Telza                            40/12.5mg; 80/12.5mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Telmisartan and diuretics",
+              "medicineNameAndStrength": "Telpres Plus                       40/12.5mg; 80/12.5mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Telmisartan and diuretics",
+              "medicineNameAndStrength": "Tesar co                            40/12.5mg; 80/12.5mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Telmisartan and diuretics",
+              "medicineNameAndStrength": "Ticarda Plus                       40/12.5mg; 80/12.5mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Telmisartan and diuretics",
+              "medicineNameAndStrength": "Tremistan Plus                   40/12.5mg; 80/12.5mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Valsartan and diuretics",
+              "medicineNameAndStrength": "Niosar co        80/12.5mg; 160/12.5mg; 160/25mg",
+              "excludedPlans": "Except: only Exec & Comp"
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Valsartan and diuretics",
+              "medicineNameAndStrength": "Regoval co       80/12.5mg; 160/12.5mg; 160/25mg",
+              "excludedPlans": "Except: only Exec & Comp"
+            },
+            {
+              "cdaCorePrioritySaver": "R 90.00",
+              "cdaExecutiveComprehensive": "R 100.00",
+              "medicineClass": "Angiotensin II antagonists: Combinations",
+              "activeIngredient": "Valsartan and diuretics",
+              "medicineNameAndStrength": "Valheft Co                         160/12.5mg; 160/25mg",
+              "excludedPlans": "Except: only Exec & Comp"
+            },
+            {
+              "cdaCorePrioritySaver": "R 170.00",
+              "cdaExecutiveComprehensive": "R 205.00",
+              "medicineClass": "Angiotensin II antagonists, other combinations",
+              "activeIngredient": "Valsartan, Amlodipine and Hydrochlorothiazide",
+              "medicineNameAndStrength": "Arlozyb co                 5/160/12.5mg; 5/160/25mg; 10/160/12.5mg; 10/160/25mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 170.00",
+              "cdaExecutiveComprehensive": "R 205.00",
+              "medicineClass": "Angiotensin II antagonists, other combinations",
+              "activeIngredient": "Valsartan, Amlodipine and Hydrochlorothiazide",
+              "medicineNameAndStrength": "Calsar co                    5/160/12.5mg; 5/160/25mg; 10/160/12.5mg; 10/160/25mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 170.00",
+              "cdaExecutiveComprehensive": "R 205.00",
+              "medicineClass": "Angiotensin II antagonists, other combinations",
+              "activeIngredient": "Valsartan, Amlodipine and Hydrochlorothiazide",
+              "medicineNameAndStrength": "Diptatris co                5/160/12.5mg; 5/160/25mg; 10/160/12.5mg; 10/160/25mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Irbesartan",
+              "medicineNameAndStrength": "Jubitan                                         150mg; 300mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Irbesartan",
+              "medicineNameAndStrength": "Trobet                                          150mg; 300mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Losartan",
+              "medicineNameAndStrength": "Annin                                             50mg; 100mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Losartan",
+              "medicineNameAndStrength": "Austell Losartan                              50mg; 100mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Losartan",
+              "medicineNameAndStrength": "Losartan Accord                             50mg; 100mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Losartan",
+              "medicineNameAndStrength": "Losartan Macleods                          50mg; 100mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Losartan",
+              "medicineNameAndStrength": "Normoten                                      50mg; 100mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Losartan",
+              "medicineNameAndStrength": "Zaario                                            50mg; 100mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Losartan",
+              "medicineNameAndStrength": "Zartan                                            50mg; 100mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Telmisartan",
+              "medicineNameAndStrength": "Telpres                                            40mg; 80mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Telmisartan",
+              "medicineNameAndStrength": "Tesminol                                         40mg; 80mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Telmisartan",
+              "medicineNameAndStrength": "Ticarda                                             40mg; 80mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 75.00",
+              "cdaExecutiveComprehensive": "R 110.00",
+              "medicineClass": "Angiotensin II antagonists: Plain",
+              "activeIngredient": "Valsartan",
+              "medicineNameAndStrength": "Niosar                                            80mg; 160mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 200.00",
+              "cdaExecutiveComprehensive": "R 200.00",
+              "medicineClass": "Anti-adrenergic agents: Alpha-adrenoreceptor antagonists",
+              "activeIngredient": "Doxazosin",
+              "medicineNameAndStrength": "Cardugen                                                     1mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 200.00",
+              "cdaExecutiveComprehensive": "R 200.00",
+              "medicineClass": "Anti-adrenergic agents: Alpha-adrenoreceptor antagonists",
+              "activeIngredient": "Doxazosin",
+              "medicineNameAndStrength": "Cardugen *                                                   4mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 200.00",
+              "cdaExecutiveComprehensive": "R 200.00",
+              "medicineClass": "Anti-adrenergic agents: Alpha-adrenoreceptor antagonists",
+              "activeIngredient": "Doxazosin",
+              "medicineNameAndStrength": "Urodoxa                                                       4mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 200.00",
+              "cdaExecutiveComprehensive": "R 200.00",
+              "medicineClass": "Anti-adrenergic agents: Methyldopa",
+              "activeIngredient": "Methyldopa",
+              "medicineNameAndStrength": "Hypotone                                                  250mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 200.00",
+              "cdaExecutiveComprehensive": "R 200.00",
+              "medicineClass": "Anti-adrenergic agents: Methyldopa",
+              "activeIngredient": "Methyldopa",
+              "medicineNameAndStrength": "Timucen                                                   250mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 40.00",
+              "cdaExecutiveComprehensive": "R 40.00",
+              "medicineClass": "Anti-adrenergic agents: Rauwolfia alkaloids",
+              "activeIngredient": "Reserpine",
+              "medicineNameAndStrength": "Reserpine                                                0.25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 120.00",
+              "cdaExecutiveComprehensive": "R 120.00",
+              "medicineClass": "Arteriolar smooth muscle agents: Hydrazinophthalazine derivatives",
+              "activeIngredient": "Hydralazine",
+              "medicineNameAndStrength": "Hydralazine HCl 25 Kiara                             25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 120.00",
+              "cdaExecutiveComprehensive": "R 120.00",
+              "medicineClass": "Arteriolar smooth muscle agents: Hydrazinophthalazine derivatives",
+              "activeIngredient": "Hydralazine",
+              "medicineNameAndStrength": "Hyperphen                                       10mg; 50mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 140.00",
+              "cdaExecutiveComprehensive": "R 140.00",
+              "medicineClass": "Beta blocking agents: Non-selective",
+              "activeIngredient": "Propranolol",
+              "medicineNameAndStrength": "Indoblok                                                     40mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 60.00",
+              "cdaExecutiveComprehensive": "R 70.00",
+              "medicineClass": "Beta blocking agents: Selective",
+              "activeIngredient": "Atenolol",
+              "medicineNameAndStrength": "Adco-Atenolol                                 50mg; 100mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 60.00",
+              "cdaExecutiveComprehensive": "R 70.00",
+              "medicineClass": "Beta blocking agents: Selective",
+              "activeIngredient": "Atenolol",
+              "medicineNameAndStrength": "Atenolol Arya *                                50mg; 100mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 60.00",
+              "cdaExecutiveComprehensive": "R 70.00",
+              "medicineClass": "Beta blocking agents: Selective",
+              "activeIngredient": "Atenolol",
+              "medicineNameAndStrength": "B-Block                                           50mg; 100mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 60.00",
+              "cdaExecutiveComprehensive": "R 70.00",
+              "medicineClass": "Beta blocking agents: Selective",
+              "activeIngredient": "Atenolol",
+              "medicineNameAndStrength": "Tenopress                                      50mg; 100mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 60.00",
+              "cdaExecutiveComprehensive": "R 70.00",
+              "medicineClass": "Beta blocking agents: Selective",
+              "activeIngredient": "Bisoprolol",
+              "medicineNameAndStrength": "Adco-Bisocor                                      5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 60.00",
+              "cdaExecutiveComprehensive": "R 70.00",
+              "medicineClass": "Beta blocking agents: Selective",
+              "activeIngredient": "Bisoprolol",
+              "medicineNameAndStrength": "Biloblok                                              5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 60.00",
+              "cdaExecutiveComprehensive": "R 70.00",
+              "medicineClass": "Beta blocking agents: Selective",
+              "activeIngredient": "Bisoprolol",
+              "medicineNameAndStrength": "Bilocor                                               5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 60.00",
+              "cdaExecutiveComprehensive": "R 70.00",
+              "medicineClass": "Beta blocking agents: Selective",
+              "activeIngredient": "Bisoprolol",
+              "medicineNameAndStrength": "Bislo                                                   5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 60.00",
+              "cdaExecutiveComprehensive": "R 70.00",
+              "medicineClass": "Beta blocking agents: Selective",
+              "activeIngredient": "Bisoprolol",
+              "medicineNameAndStrength": "Bisoprolol Unicorn                              5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 60.00",
+              "cdaExecutiveComprehensive": "R 70.00",
+              "medicineClass": "Beta blocking agents: Selective",
+              "activeIngredient": "Bisoprolol",
+              "medicineNameAndStrength": "Emcor                                                5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 60.00",
+              "cdaExecutiveComprehensive": "R 70.00",
+              "medicineClass": "Beta blocking agents: Selective",
+              "activeIngredient": "Bisoprolol",
+              "medicineNameAndStrength": "Presicard                                            5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 105.00",
+              "cdaExecutiveComprehensive": "R 105.00",
+              "medicineClass": "Calcium channel blockers and diuretics",
+              "activeIngredient": "Amlodipine and diuretics",
+              "medicineNameAndStrength": "Natrixam *                              1.5/5mg; 1.5/10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 20.00",
+              "cdaExecutiveComprehensive": "R 40.00",
+              "medicineClass": "High-ceiling diuretics",
+              "activeIngredient": "Furosemide",
+              "medicineNameAndStrength": "Defulide                                                     40mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 20.00",
+              "cdaExecutiveComprehensive": "R 40.00",
+              "medicineClass": "High-ceiling diuretics",
+              "activeIngredient": "Furosemide",
+              "medicineNameAndStrength": "Furobe                                                        40mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 20.00",
+              "cdaExecutiveComprehensive": "R 40.00",
+              "medicineClass": "High-ceiling diuretics",
+              "activeIngredient": "Furosemide",
+              "medicineNameAndStrength": "Furosemide  40 Unimed                              40mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 20.00",
+              "cdaExecutiveComprehensive": "R 15.00",
+              "medicineClass": "Low-ceiling diuretics: Thiazides, plain",
+              "activeIngredient": "Hydrochlorothiazide",
+              "medicineNameAndStrength": "Gulf Hydrochlorothiazide                            25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 20.00",
+              "cdaExecutiveComprehensive": "R 15.00",
+              "medicineClass": "Low-ceiling diuretics: Thiazides, plain",
+              "activeIngredient": "Hydrochlorothiazide",
+              "medicineNameAndStrength": "Ridaq                                                       12.5mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 15.00",
+              "cdaExecutiveComprehensive": "R 15.00",
+              "medicineClass": "Low-ceiling diuretics: Thiazides, plain",
+              "activeIngredient": "Hydrochlorothiazide",
+              "medicineNameAndStrength": "Zidaflo                                           12.5mg; 25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 25.00",
+              "cdaExecutiveComprehensive": "R 25.00",
+              "medicineClass": "Low-ceiling diuretics: excluding Thiazides",
+              "activeIngredient": "Indapamide",
+              "medicineNameAndStrength": "Adco-Dapamax                                          2.5mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 25.00",
+              "cdaExecutiveComprehensive": "R 25.00",
+              "medicineClass": "Low-ceiling diuretics: excluding Thiazides",
+              "activeIngredient": "Indapamide",
+              "medicineNameAndStrength": "Catexan                                                     2.5mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 25.00",
+              "cdaExecutiveComprehensive": "R 25.00",
+              "medicineClass": "Low-ceiling diuretics: excluding Thiazides",
+              "activeIngredient": "Indapamide",
+              "medicineNameAndStrength": "Cipla-Indapamide                                       2.5mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 25.00",
+              "cdaExecutiveComprehensive": "R 25.00",
+              "medicineClass": "Low-ceiling diuretics: excluding Thiazides",
+              "activeIngredient": "Indapamide",
+              "medicineNameAndStrength": "Daptril *                                                    2.5mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 25.00",
+              "cdaExecutiveComprehensive": "R 25.00",
+              "medicineClass": "Low-ceiling diuretics: excluding Thiazides",
+              "activeIngredient": "Indapamide",
+              "medicineNameAndStrength": "Mylan Indapamide                                     2.5mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 120.00",
+              "cdaExecutiveComprehensive": "R 120.00",
+              "medicineClass": "Potassium sparing agents",
+              "activeIngredient": "Spironolactone",
+              "medicineNameAndStrength": "Aldactone                                                   25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 120.00",
+              "cdaExecutiveComprehensive": "R 120.00",
+              "medicineClass": "Potassium sparing agents",
+              "activeIngredient": "Spironolactone",
+              "medicineNameAndStrength": "Spiractin *                                                   25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 120.00",
+              "cdaExecutiveComprehensive": "R 120.00",
+              "medicineClass": "Potassium sparing agents",
+              "activeIngredient": "Spironolactone",
+              "medicineNameAndStrength": "Spironolactone 25mg Accord                       25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 120.00",
+              "cdaExecutiveComprehensive": "R 120.00",
+              "medicineClass": "Potassium sparing agents",
+              "activeIngredient": "Spironolactone",
+              "medicineNameAndStrength": "Spironolactone 25 Kiara                               25mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 130.00",
+              "cdaExecutiveComprehensive": "R 130.00",
+              "medicineClass": "Potassium supplements",
+              "activeIngredient": "Potassium chloride",
+              "medicineNameAndStrength": "Plenish-K SR *                                           600mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 130.00",
+              "cdaExecutiveComprehensive": "R 130.00",
+              "medicineClass": "Potassium supplements",
+              "activeIngredient": "Potassium chloride",
+              "medicineNameAndStrength": "Ultipot                                                      600mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 245.00",
+              "cdaExecutiveComprehensive": "R 245.00",
+              "medicineClass": "Selective calcium channel blockers with direct cardiac effects",
+              "activeIngredient": "Diltiazem",
+              "medicineNameAndStrength": "Adco-Zildem SR                             180mg; 240mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 245.00",
+              "cdaExecutiveComprehensive": "R 245.00",
+              "medicineClass": "Selective calcium channel blockers with direct cardiac effects",
+              "activeIngredient": "Verapamil",
+              "medicineNameAndStrength": "Verahexal 240 SR                                      240mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 245.00",
+              "cdaExecutiveComprehensive": "R 245.00",
+              "medicineClass": "Selective calcium channel blockers with direct cardiac effects",
+              "activeIngredient": "Verapamil",
+              "medicineNameAndStrength": "Verapamil 40 Oethmaan                              40mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 80.00",
+              "medicineClass": "Selective calcium channel blockers with mainly vascular effects",
+              "activeIngredient": "Amlodipine",
+              "medicineNameAndStrength": "Amloc                                                5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 80.00",
+              "medicineClass": "Selective calcium channel blockers with mainly vascular effects",
+              "activeIngredient": "Amlodipine",
+              "medicineNameAndStrength": "Amlodac                                             5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 80.00",
+              "medicineClass": "Selective calcium channel blockers with mainly vascular effects",
+              "activeIngredient": "Amlodipine",
+              "medicineNameAndStrength": "Amlodipine Hetero                              5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 80.00",
+              "medicineClass": "Selective calcium channel blockers with mainly vascular effects",
+              "activeIngredient": "Amlodipine",
+              "medicineNameAndStrength": "Amlodipine Unicorn                            5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 80.00",
+              "medicineClass": "Selective calcium channel blockers with mainly vascular effects",
+              "activeIngredient": "Amlodipine",
+              "medicineNameAndStrength": "Amlodipine Unimed                            5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 80.00",
+              "medicineClass": "Selective calcium channel blockers with mainly vascular effects",
+              "activeIngredient": "Amlodipine",
+              "medicineNameAndStrength": "Amtas                                                5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 80.00",
+              "medicineClass": "Selective calcium channel blockers with mainly vascular effects",
+              "activeIngredient": "Amlodipine",
+              "medicineNameAndStrength": "Aprate                                               5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 80.00",
+              "medicineClass": "Selective calcium channel blockers with mainly vascular effects",
+              "activeIngredient": "Amlodipine",
+              "medicineNameAndStrength": "Austell-Amlodipine                              5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 80.00",
+              "medicineClass": "Selective calcium channel blockers with mainly vascular effects",
+              "activeIngredient": "Amlodipine",
+              "medicineNameAndStrength": "Ciplavasc                                            5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 80.00",
+              "medicineClass": "Selective calcium channel blockers with mainly vascular effects",
+              "activeIngredient": "Amlodipine",
+              "medicineNameAndStrength": "Gulf Amlodipine *                               5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 80.00",
+              "medicineClass": "Selective calcium channel blockers with mainly vascular effects",
+              "activeIngredient": "Amlodipine",
+              "medicineNameAndStrength": "Pendine                                              5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 80.00",
+              "medicineClass": "Selective calcium channel blockers with mainly vascular effects",
+              "activeIngredient": "Amlodipine",
+              "medicineNameAndStrength": "Vasloc                                                5mg; 10mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 80.00",
+              "medicineClass": "Selective calcium channel blockers with mainly vascular effects",
+              "activeIngredient": "Felodipine",
+              "medicineNameAndStrength": "Felodipine Kiara                                  5mg; 10mg",
+              "excludedPlans": "Except: only Exec & Comp"
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 80.00",
+              "medicineClass": "Selective calcium channel blockers with mainly vascular effects",
+              "activeIngredient": "Nifedipine",
+              "medicineNameAndStrength": "Adalat XL                                                    30mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 80.00",
+              "medicineClass": "Selective calcium channel blockers with mainly vascular effects",
+              "activeIngredient": "Nifedipine",
+              "medicineNameAndStrength": "Cipalat Retard                                             20mg",
+              "excludedPlans": ""
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 80.00",
+              "medicineClass": "Selective calcium channel blockers with mainly vascular effects",
+              "activeIngredient": "Nifedipine",
+              "medicineNameAndStrength": "Cipalat XR                                         30mg, 60mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 80.00",
+              "medicineClass": "Selective calcium channel blockers with mainly vascular effects",
+              "activeIngredient": "Nifedipine",
+              "medicineNameAndStrength": "Fedaloc SR                                        30mg, 60mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 80.00",
+              "medicineClass": "Selective calcium channel blockers with mainly vascular effects",
+              "activeIngredient": "Nifedipine",
+              "medicineNameAndStrength": "Fidocare XL                                       30mg, 60mg",
+              "excludedPlans": "KeyCare"
+            },
+            {
+              "cdaCorePrioritySaver": "R 80.00",
+              "cdaExecutiveComprehensive": "R 80.00",
+              "medicineClass": "Selective calcium channel blockers with mainly vascular effects",
+              "activeIngredient": "Nifedipine",
+              "medicineNameAndStrength": "Gitsalat                                                       30mg",
+              "excludedPlans": "KeyCare"
+            }
+          ]
+        }
+      }
+    },
+    "endocrineMetabolic": {
+      "conditions": {
+        "Diabetes Insipidus": {
+          "icd10": [
+            {
+              "code": "E23.2",
+              "description": "Diabetes insipidus"
+            },
+            {
+              "code": "N25.1",
+              "description": "Nephrogenic diabetes insipidus"
+            }
+          ],
+          "treatment": {
+            "diagnostic": [],
+            "ongoing": []
+          },
+          "medicines": []
+        },
+        "Diabetes Mellitus Type 1": {
+          "icd10": [
+            {
+              "code": "G59.0",
+              "description": "Diabetic mononeuropathy (E10-E14+ with common fourth character .4)"
+            },
+            {
+              "code": "G63.2",
+              "description": "Diabetic polyneuropathy (E10-E14+ with common fourth character .4)"
+            },
+            {
+              "code": "E10.0",
+              "description": "Insulin-dependent diabetes mellitus with coma"
+            },
+            {
+              "code": "E10.1",
+              "description": "Insulin-dependent diabetes mellitus with ketoacidosis"
+            },
+            {
+              "code": "E10.2+I79.2*",
+              "description": "Insulin-dependent diabetes mellitus with renal complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E10.2+N08.3*",
+              "description": "Insulin-dependent diabetes mellitus with renal complications/Insulin-dependent diabetic nephropathy, intracapillary glomerulonephrosis, Kimmelstiel-Wilson syndrome"
+            },
+            {
+              "code": "E10.3+H28.0*",
+              "description": "Insulin-dependent diabetes mellitus with ophthalmic complications/ Diabetic cataract"
+            },
+            {
+              "code": "E10.3+H36.0*",
+              "description": "Insulin-dependent diabetes mellitus with ophthalmic complications/ Diabetic retinopathy"
+            },
+            {
+              "code": "E10.3",
+              "description": "Insulin-dependent diabetes mellitus with ophthalmic complications/Diabetic retinopathy (E10-E14+ with common fourth character .3)"
+            },
+            {
+              "code": "E10.3+I79.2*",
+              "description": "Insulin-dependent diabetes mellitus with ophthalmic complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E10.4+G59.0*",
+              "description": "Insulin-dependent diabetes mellitus with neurological complications/ Diabetic mononeuropathy"
+            },
+            {
+              "code": "E10.4+G63.2*",
+              "description": "Insulin-dependent diabetes mellitus with neurological complications/ Diabetic polyneuropathy"
+            },
+            {
+              "code": "E10.4",
+              "description": "Insulin-dependent diabetes mellitus with neurological complications/Diabetic polyneuropathy (E10-E14+ with common fourth character .4)"
+            },
+            {
+              "code": "E10.4+G73.0*",
+              "description": "Insulin-dependent diabetes mellitus with neurological complications/ Diabetic amyotrophy"
+            },
+            {
+              "code": "E10.4+G99.0*",
+              "description": "Insulin-dependent diabetes mellitus with neurological complications/Daibeteic autonomic neuropathy and or Diabetic autonomic polyneuropathy"
+            },
+            {
+              "code": "E10.4+I79.2*",
+              "description": "Insulin-dependent diabetes mellitus with neurological complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E10.5",
+              "description": "Insulin-dependent diabetes mellitus with peripheral circulatory complications"
+            },
+            {
+              "code": "E10.6",
+              "description": "Insulin-dependent diabetes mellitus with other specified complications"
+            },
+            {
+              "code": "E10.6+I79.2*",
+              "description": "Insulin-dependent diabetes mellitus with other specified complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E10.6+M14.2*",
+              "description": "Insulin-dependent diabetes mellitus with other specified complications/Diabetic arthropathy"
+            },
+            {
+              "code": "E10.6+M14.6*",
+              "description": "Insulin-dependent diabetes mellitus with other specified complications/Diabetic neuropathic arthropathyarthropathy"
+            },
+            {
+              "code": "E10.7",
+              "description": "Insulin-dependent diabetes mellitus with multiple complications"
+            },
+            {
+              "code": "E10.7+I79.2*",
+              "description": "Insulin-dependent diabetes mellitus with multiple complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E10.8",
+              "description": "Insulin-dependent diabetes mellitus with unspecified complications"
+            },
+            {
+              "code": "E10.8+I79.2*",
+              "description": "Insulin-dependent diabetes mellitus with unspecified complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E10.9",
+              "description": "Insulin-dependent diabetes mellitus without complications"
+            },
+            {
+              "code": "E10.9+I79.2*",
+              "description": "Insulin-dependent diabetes mellitus without complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E12.0",
+              "description": "Malnutrition-related diabetes mellitus with coma"
+            },
+            {
+              "code": "E12.1",
+              "description": "Malnutrition-related diabetes mellitus with ketoacidosis"
+            },
+            {
+              "code": "E12.2+I79.2*",
+              "description": "Malnutrition-related diabetes mellitus with renal complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E12.2+N08.3*",
+              "description": "Malnutrition-related diabetes mellitus with renal complications/Insulin-dependent diabetic nephropathy, intracapillary glomerulonephrosis, Kimmelstiel-Wilson syndrome"
+            },
+            {
+              "code": "E12.3+H28.0*",
+              "description": "Malnutrition-related diabetes mellitus with ophthalmic complications/ Diabetic cataract"
+            },
+            {
+              "code": "E12.3",
+              "description": "Malnutrition-related diabetes mellitus with ophthalmic complications/Diabetic cataract (E10-E14+ with common fourth character .3)"
+            },
+            {
+              "code": "E12.3+H36.0*",
+              "description": "Malnutrition-related diabetes mellitus with ophthalmic complications/ Diabetic retinopathy"
+            },
+            {
+              "code": "E12.3+I79.2*",
+              "description": "Malnutrition-related diabetes mellitus with ophthalmic complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E12.4+G59.0*",
+              "description": "Malnutrition-relatedt diabetes mellitus with neurological complications/ Diabetic mononeuropathy"
+            },
+            {
+              "code": "E12.4+G63.2*",
+              "description": "Malnutrition-related diabetes mellitus with neurological complications/Diabetic polyneuropathy (E10-E14+ with common fourth character .4)"
+            },
+            {
+              "code": "E12.4",
+              "description": "Malnutrition-related diabetes mellitus with neurological complications"
+            },
+            {
+              "code": "E12.4+G73.0*",
+              "description": "Malnutrition-relateddiabetes mellitus with neurological complications/ Diabetic amyotrophy"
+            },
+            {
+              "code": "E12.4+G99.0*",
+              "description": "Malnutrition-relateddiabetes mellitus with neurological complications/Daibeteic autonomic neuropathy and or Diabetic autonomic polyneuropathy"
+            },
+            {
+              "code": "E12.4+I79.2*",
+              "description": "Malnutrition-related diabetes mellitus with neurological complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E12.5",
+              "description": "Malnutrition-related diabetes mellitus with peripheral circulatory complications"
+            },
+            {
+              "code": "E12.5+I79.2*",
+              "description": "Malnutrition-related diabetes mellitus with peripheral circulatory complications/ Diabetic peripheral angiopathy"
+            },
+            {
+              "code": "E12.6",
+              "description": "Malnutrition-related diabetes mellitus with other specified complications"
+            },
+            {
+              "code": "E12.6+I79.2*",
+              "description": "Malnutrition-related diabetes mellitus with other specified complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E12.6+M14.2*",
+              "description": "Malnutrition-related  diabetes mellitus with other specified complications/Diabetic arthropathy"
+            },
+            {
+              "code": "E12.6+M14.6*",
+              "description": "Malnutrition-related  diabetes mellitus with other specified complications/Diabetic neuropathic arthropathyarthropathy"
+            },
+            {
+              "code": "E12.7",
+              "description": "Malnutrition-related diabetes mellitus with multiple complications"
+            },
+            {
+              "code": "E12.7+I79.2*",
+              "description": "Malnutrition-related diabetes mellitus with multiple complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E12.8",
+              "description": "Malnutrition-related diabetes mellitus with unspecified complications"
+            },
+            {
+              "code": "E12.8+I79.2*",
+              "description": "Malnutrition-related diabetes mellitus with unspecified complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E12.9",
+              "description": "Malnutrition-related diabetes mellitus without complications"
+            },
+            {
+              "code": "E12.9+I79.2*",
+              "description": "Malnutrition-related diabetes mellitus without complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E13.2+I79.2*",
+              "description": "Other specified diabetes mellitus with renal complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E13.3",
+              "description": "Other specified diabetes mellitus with ophthalmic complications"
+            },
+            {
+              "code": "E13.3+H28.0*",
+              "description": "Other specified diabetes mellitus with ophthalmic complications/Diabetic cataract (E10-E14+ with common fourth character .3)"
+            },
+            {
+              "code": "E13.3+H36.0*",
+              "description": "Other specified diabetes mellitus with ophthalmic complications/Diabetic retinopathy (E10-E14+ with common fourth character .3)"
+            },
+            {
+              "code": "E13.3+I79.2*",
+              "description": "Other specified diabetes mellitus with ophthalmic complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E13.4",
+              "description": "Other specified diabetes mellitus - With ophtalmic complication"
+            },
+            {
+              "code": "E13.4+G63.2*",
+              "description": "Other specified diabetes mellitus with neurological complications/Diabetic polyneuropathy (E10-E14+ with common fourth character .4)"
+            },
+            {
+              "code": "E13.4+I79.2*",
+              "description": "Other specified diabetes mellitus with neurological complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E13.6+I79.2*",
+              "description": "Other specified diabetes mellitus with other specified complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E13.7+I79.2*",
+              "description": "Other specified diabetes mellitus with multiple complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E13.8+I79.2*",
+              "description": "Other specified diabetes mellitus with unspecified complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E13.9+I79.2*",
+              "description": "Other specified diabetes mellitus without complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E14.2+I79.2*",
+              "description": "Unspecified diabetes mellitus with renal complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E14.2+N08.3*",
+              "description": "Unspecified diabetes mellitus with renal complications/Unspecified diabeticnephropathy, intracapillary glomerulonephrosis, Kimmelstiel-Wilson syndrome"
+            },
+            {
+              "code": "E14.3",
+              "description": "Unspecified diabetes mellitus with renal complications"
+            },
+            {
+              "code": "E14.3+H28.0*",
+              "description": "Unspecified diabetes mellitus - With ophtalmic complications / Diabetic cataract"
+            },
+            {
+              "code": "E14.3+H36.0*",
+              "description": "Unspecified diabetes mellitus with ophthalmic complications/Diabetic retinopathy (E10-E14+ with common fourth character .3)"
+            },
+            {
+              "code": "E14.3+I79.2*",
+              "description": "Unspecified diabetes mellitus with ophthalmic complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E14.4",
+              "description": "Unspecified diabetes mellitus with ophthalmic complications"
+            },
+            {
+              "code": "E14.4+G63.2*",
+              "description": "Unspecified diabetes mellitus with neurological complications/Diabetic polyneuropathy (E10-E14+ with common fourth character .4)"
+            },
+            {
+              "code": "E14.4+I79.2*",
+              "description": "Unspecified diabetes mellitus with neurological complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E14.6+I79.2*",
+              "description": "Unspecified diabetes mellitus with other specified complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E14.7+I79.2*",
+              "description": "Unspecified diabetes mellitus with multiple complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E14.8+I79.2*",
+              "description": "Unspecified diabetes mellitus with unspecified complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E14.9+I79.2*",
+              "description": "Unspecified diabetes mellitus without complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "O24.0",
+              "description": "Pre-existing diabetes mellitus, insulin-dependent"
+            },
+            {
+              "code": "O24.2",
+              "description": "Pre-existing malnutrition-related diabetes mellitus"
+            },
+            {
+              "code": "O24.3",
+              "description": "Pre-existing diabetes mellitus, unspecified"
+            },
+            {
+              "code": "O24.4",
+              "description": "Diabetes mellitus arising in pregnancy"
+            },
+            {
+              "code": "O24.9",
+              "description": "Diabetes mellitus in pregnancy, unspecified"
+            }
+          ],
+          "treatment": {
+            "diagnostic": [],
+            "ongoing": []
+          },
+          "medicines": []
+        },
+        "Diabetes Mellitus Type 2": {
+          "icd10": [
+            {
+              "code": "E11.0",
+              "description": "Non-insulin-dependent diabetes mellitus with coma"
+            },
+            {
+              "code": "E11.1",
+              "description": "Non-insulin-dependent diabetes mellitus with ketoacidosis"
+            },
+            {
+              "code": "E11.2+I79.2*",
+              "description": "Non-insulin-dependent diabetes mellitus with renal complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E11.2+N08.3*",
+              "description": "Non-insulin-dependent diabetes mellitus with renal complications/Insulin-dependent diabetic nephropathy, intracapillary glomerulonephrosis, Kimmelstiel-Wilson syndrome"
+            },
+            {
+              "code": "E11.3+H28.0*",
+              "description": "Non-insulin-dependent diabetes mellitus with ophthalmic complications/ Diabetic cataract"
+            },
+            {
+              "code": "E11.3+H36.0*",
+              "description": "Non-insulin-dependent diabetes mellitus with ophthalmic complications/ Diabetic retinopathy"
+            },
+            {
+              "code": "E11.3+I79.2*",
+              "description": "Non-insulin-dependent diabetes mellitus with ophthalmic complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E11.4+G59.0*",
+              "description": "Non-insulin-dependent diabetes mellitus with neurological complications/ Diabetic mononeuropathy"
+            },
+            {
+              "code": "E11.4+G63.2*",
+              "description": "Non-insulin-dependent diabetes mellitus with neurological complications/ Diabetic polyneuropathy"
+            },
+            {
+              "code": "E11.4+G73.0*",
+              "description": "Non-insulin-dependent diabetes mellitus with neurological complications/ Diabetic amyotrophy"
+            },
+            {
+              "code": "E11.4+G99.0*",
+              "description": "Non-insulin-dependent diabetes mellitus with neurological complications/Daibeteic autonomic neuropathy and or Diabetic autonomic polyneuropathy"
+            },
+            {
+              "code": "E11.4+I79.2*",
+              "description": "Non-insulin-dependent diabetes mellitus with neurological complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E11.5",
+              "description": "Non-insulin-dependent diabetes mellitus with peripheral circulatory complications"
+            },
+            {
+              "code": "E11.5+I79.2*",
+              "description": "Non-insulin-dependent diabetes mellitus with peripheral circulatory complications/ Diabetic peripheral angiopathy"
+            },
+            {
+              "code": "E11.6",
+              "description": "Non-insulin-dependent diabetes mellitus with other specified complications"
+            },
+            {
+              "code": "E11.6+I79.2*",
+              "description": "Non-insulin-dependent diabetes mellitus with other specified complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E11.6+M14.2*",
+              "description": "Non-insulin-dependent diabetes mellitus with other specified complications/Diabetic arthropathy"
+            },
+            {
+              "code": "E11.6+M14.6*",
+              "description": "Non-insulin-dependent diabetes mellitus with other specified complications/Diabetic neuropathic arthropathyarthropathy"
+            },
+            {
+              "code": "E11.7",
+              "description": "Non-insulin-dependent diabetes mellitus with multiple complications"
+            },
+            {
+              "code": "E11.7+I79.2*",
+              "description": "Non-insulin-dependent diabetes mellitus with multiple complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E11.8",
+              "description": "Non-insulin-dependent diabetes mellitus with unspecified complications"
+            },
+            {
+              "code": "E11.8+I79.2*",
+              "description": "Non-insulin-dependent diabetes mellitus with unspecified complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E11.9",
+              "description": "Non-insulin-dependent diabetes mellitus without complications"
+            },
+            {
+              "code": "E11.9+I79.2*",
+              "description": "Non-insulin-dependent diabetes mellitus without complications/Peripheral angiopathy in diseases classified elsewhere"
+            },
+            {
+              "code": "E12.0",
+              "description": "Malnutrition-related diabetes mellitus with coma"
+            },
+            {
+              "code": "E12.1",
+              "description": "Malnutrition-related diabetes mellitus with ketoacidosis"
+            },
+            {
+              "code": "E12.2+N08.3*",
+              "description": "Malnutrition-related diabetes mellitus with renal complications/Insulin-dependent diabetic nephropathy, intracapillary glomerulonephrosis, Kimmelstiel-Wilson syndrome"
+            },
+            {
+              "code": "E12.3+H28.0*",
+              "description": "Malnutrition-related diabetes mellitus with ophthalmic complications/ Diabetic cataract"
+            },
+            {
+              "code": "E12.3+H36.0*",
+              "description": "Malnutrition-related diabetes mellitus with ophthalmic complications/ Diabetic retinopathy"
+            },
+            {
+              "code": "E12.4+G59.0*",
+              "description": "Malnutrition-relatedt diabetes mellitus with neurological complications/ Diabetic mononeuropathy"
+            },
+            {
+              "code": "E12.4+G63.2*",
+              "description": "Malnutrition-relateddiabetes mellitus with neurological complications/ Diabetic polyneuropathy"
+            },
+            {
+              "code": "E12.4+G73.0*",
+              "description": "Malnutrition-relateddiabetes mellitus with neurological complications/ Diabetic amyotrophy"
+            },
+            {
+              "code": "E12.4+G99.0*",
+              "description": "Malnutrition-relateddiabetes mellitus with neurological complications/Daibeteic autonomic neuropathy and or Diabetic autonomic polyneuropathy"
+            },
+            {
+              "code": "E12.5",
+              "description": "Malnutrition-related diabetes mellitus with peripheral circulatory complications"
+            },
+            {
+              "code": "E12.5+I79.2*",
+              "description": "Malnutrition-related diabetes mellitus with peripheral circulatory complications/ Diabetic peripheral angiopathy"
+            },
+            {
+              "code": "E12.6",
+              "description": "Malnutrition-related diabetes mellitus with other specified complications"
+            },
+            {
+              "code": "E12.6+M14.2*",
+              "description": "Malnutrition-related  diabetes mellitus with other specified complications/Diabetic arthropathy"
+            },
+            {
+              "code": "E12.6+M14.6*",
+              "description": "Malnutrition-related  diabetes mellitus with other specified complications/Diabetic neuropathic arthropathyarthropathy"
+            },
+            {
+              "code": "E12.7",
+              "description": "Malnutrition-related diabetes mellitus with multiple complications"
+            },
+            {
+              "code": "E12.8",
+              "description": "Malnutrition-related diabetes mellitus with unspecified complications"
+            },
+            {
+              "code": "E12.9",
+              "description": "Malnutrition-related diabetes mellitus without complications"
+            },
+            {
+              "code": "O24.1",
+              "description": "Pre-existing diabetes mellitus, non-insulin-dependent"
+            },
+            {
+              "code": "O24.2",
+              "description": "Pre-existing malnutrition-related diabetes mellitus"
+            },
+            {
+              "code": "O24.3",
+              "description": "Pre-existing diabetes mellitus, unspecified"
+            }
+          ],
+          "treatment": {
+            "diagnostic": [],
+            "ongoing": []
+          },
+          "medicines": []
+        }
+      }
+    }
+  },
+  "sourceFiles": {
+    "cardioConditions": "/Users/tjmoipolai/Documents/Chronic Treatment app/Cardiovascular System CONDITIONS.csv",
+    "cardioMedicines": "/Users/tjmoipolai/Documents/Chronic Treatment app/Cardiovascular System Medicine List.csv",
+    "cardioTreatment": "/Users/tjmoipolai/Documents/Chronic Treatment app/Cardiovascular System Treatment Basket.csv",
+    "endoConditions": "/Users/tjmoipolai/Documents/Chronic Treatment app/Endocrine & Metabolic Disorders CONDITIONS.csv",
+    "endoMedicines": "/Users/tjmoipolai/Documents/Chronic Treatment app/Endocrine & Metabolic Disorders Medicine List.csv",
+    "endoTreatment": "/Users/tjmoipolai/Documents/Chronic Treatment app/Endocrine & Metabolic Disorders Treatment Basket.csv"
+  }
+}
